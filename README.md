@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/85BracketMatching` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppBracketMatching`](https://github.com/YuZhangWang/CppBracketMatching) |
-| 配套博客 | [Bracket Matching](https://yuzhang.wang/project-cpp-bracket-matching/) |
+| 配套博客 | [Bracket Matching](https://yuzhang.wang/180-cpp-bracket-matching/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ int main()
 
 ## 相关文章
 
-- 博客文章：[Bracket Matching](https://yuzhang.wang/project-cpp-bracket-matching/)
+- 博客文章：[Bracket Matching](https://yuzhang.wang/180-cpp-bracket-matching/)
 - GitHub 仓库：[CppBracketMatching](https://github.com/YuZhangWang/CppBracketMatching)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
